@@ -123,6 +123,7 @@ These links provide context; they do not define this fictional protocol.
 - [How to integrate bKash and Nagad payments in a website](https://www.payjn.com/guides/bangladesh-bkash-nagad-api-integration/)
 - [Bangladesh payment gateway for international businesses](https://www.payjn.com/markets/bangladesh/)
 - [Which provider can integrate bKash and Nagad APIs for overseas businesses?](https://www.payjn.com/help/bkash-nagad-api-provider/)
+- [Companion article: accepting bKash, Nagad and Upay from outside Bangladesh](https://dev.to/jaysononlyone/accepting-bkash-nagad-and-upay-from-outside-bangladesh-an-engineering-checklist-173i)
 
 ## License
 
